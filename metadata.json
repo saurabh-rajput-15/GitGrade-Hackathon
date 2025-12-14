@@ -1,0 +1,5 @@
+{
+  "name": "GitGrade – Repository Mirror",
+  "description": "An AI-powered GitHub repository analyzer that acts as a coding mentor and recruiter. It provides a quality score, written summary, and personalized improvement roadmap based on code structure, documentation, and best practices.",
+  "requestFramePermissions": []
+}
